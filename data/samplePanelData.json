@@ -1,0 +1,14 @@
+[
+  { "panelId": "PANEL-A1", "power_kW": 0.38, "energy_kWh": 0.0063, "voltage_V": 383.2, "temperature_C": 42.1, "efficiency_pct": 91.2, "batteryLevel_pct": 78.4, "status": "normal" },
+  { "panelId": "PANEL-A2", "power_kW": 0.35, "energy_kWh": 0.0058, "voltage_V": 379.8, "temperature_C": 44.3, "efficiency_pct": 88.5, "batteryLevel_pct": 80.1, "status": "normal" },
+  { "panelId": "PANEL-A3", "power_kW": 0.36, "energy_kWh": 0.0060, "voltage_V": 381.0, "temperature_C": 43.7, "efficiency_pct": 89.2, "batteryLevel_pct": 77.9, "status": "normal" },
+  { "panelId": "PANEL-A4", "power_kW": 0.34, "energy_kWh": 0.0057, "voltage_V": 378.5, "temperature_C": 45.1, "efficiency_pct": 87.3, "batteryLevel_pct": 76.2, "status": "normal" },
+  { "panelId": "PANEL-B1", "power_kW": 0.37, "energy_kWh": 0.0062, "voltage_V": 382.1, "temperature_C": 42.9, "efficiency_pct": 90.1, "batteryLevel_pct": 79.3, "status": "normal" },
+  { "panelId": "PANEL-B2", "power_kW": 0.0,  "energy_kWh": 0.0,    "voltage_V": 0.0,   "temperature_C": 93.4, "efficiency_pct": 0.0,  "batteryLevel_pct": 12.1, "status": "fault" },
+  { "panelId": "PANEL-B3", "power_kW": 0.36, "energy_kWh": 0.0060, "voltage_V": 380.3, "temperature_C": 43.5, "efficiency_pct": 89.7, "batteryLevel_pct": 78.8, "status": "normal" },
+  { "panelId": "PANEL-B4", "power_kW": 0.35, "energy_kWh": 0.0058, "voltage_V": 379.1, "temperature_C": 44.8, "efficiency_pct": 88.1, "batteryLevel_pct": 77.5, "status": "normal" },
+  { "panelId": "PANEL-C1", "power_kW": 0.21, "energy_kWh": 0.0035, "voltage_V": 372.1, "temperature_C": 61.7, "efficiency_pct": 58.3, "batteryLevel_pct": 68.9, "status": "degraded" },
+  { "panelId": "PANEL-C2", "power_kW": 0.37, "energy_kWh": 0.0062, "voltage_V": 381.9, "temperature_C": 43.2, "efficiency_pct": 90.4, "batteryLevel_pct": 79.0, "status": "normal" },
+  { "panelId": "PANEL-C3", "power_kW": 0.36, "energy_kWh": 0.0060, "voltage_V": 380.7, "temperature_C": 43.9, "efficiency_pct": 89.0, "batteryLevel_pct": 78.1, "status": "normal" },
+  { "panelId": "PANEL-C4", "power_kW": 0.35, "energy_kWh": 0.0058, "voltage_V": 379.4, "temperature_C": 44.5, "efficiency_pct": 87.8, "batteryLevel_pct": 76.7, "status": "normal" }
+]
